@@ -1,0 +1,2 @@
+# TourismSystem
+基于Python+Django+MySQL的旅游推荐算法协同过滤系统设计与实现带万字论文，基于算法协同过滤的旅游推荐系统
